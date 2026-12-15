@@ -15,7 +15,7 @@ export default function IndexPage() {
           <summary className="cursor-pointer font-medium">Zomi translation example</summary>
           <p lang="en">{reference.source}</p>
           <p lang="ctd">{reference.reference}</p>
-          <p className="text-xs">Reference example — pending human review; not live model output.</p>
+          <p className="text-xs">Reference example — approved by Sianpu (20/20); not live model output.</p>
         </details>
       </aside>
       <Chat id={id} />
